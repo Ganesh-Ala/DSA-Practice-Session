@@ -2,7 +2,7 @@
 
 Welcome to my **Codegnan Python Full Stack Development Practice Repository**.
 
-This repository documents my independent practice sessions, practical learning, assignments, technical skills, debugging experiences, and professional development activities during my training at Codegnan, Hyderabad.
+This repository documents my independent practice sessions, practical learning, assignments, coding exercises, debugging experiences, and professional development activities during my training at Codegnan, Hyderabad.
 
 ## 🎯 Purpose
 
@@ -27,7 +27,9 @@ Practice-Session/
 ├── Day-07~(30-11)/
 ├── Day-09~(02-12)/
 ├── Day-11~(04-12)/
-└── Day-14~(09-12)/
+├── Day-14~(09-12)/
+├── Day-16~(11-12)/
+└── Day-18~(14-12)/
 ```
 
 ## 📅 Session Details
@@ -41,10 +43,12 @@ Practice-Session/
 | `Day-09~(02-12)` | Python assignment practice – Student Information Display, Student Marks Calculator, Personal Profile Generator, and Shopping Bill Generator |
 | `Day-11~(04-12)` | Python assignment practice – Mathematical Operations Calculator, Number Comparison Program, and Employee Salary Calculator |
 | `Day-14~(09-12)` | Python assignment practice – Assignment Operators Demonstration, Student Scholarship Eligibility Checker, Membership Operators Search Program, String Information Display, String Indexing and Slicing, String Operations, and Name Formatting Application |
+| `Day-16~(11-12)` | Practice activity: recorded a written Python weekly exam |
+| `Day-18~(14-12)` | Python assignment practice – Character and Word Counter (Task 5); characters, words, and spaces are currently calculated in the committed code |
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
 
-Each completed session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps.
+Each completed session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps. A folder without a session README or with only partial code is documented according to its current committed contents.
 
 ## 📚 Practice Categories
 
@@ -99,7 +103,7 @@ Practice progress is maintained through individual session documentation and a c
 | PS-07 | 07-12-2026 | Cancelled |
 | PS-08 | 09-12-2026 | Recorded |
 
-**Note:** Practice Session numbers follow the independent practice schedule. They are separate from the regular PFS classroom Day numbers.
+**Note:** The Day-16 and Day-18 folders are present in the repository, but they do not by themselves establish that separate scheduled practice sessions took place. Their committed work is described in the Session Details section above. Practice Session numbers follow the independent practice schedule and are separate from regular PFS classroom Day numbers.
 
 **My Goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
 

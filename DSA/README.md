@@ -32,18 +32,25 @@ DSA/
 │
 ├── README.md
 │
-└── Day-01~(11-12)/
-    └── Problems/
-        └── 01.py
+├── Day-01~(11-12)/
+│   ├── README.md
+│   └── problems.py
+│
+└── Day-02~(14-12)/
+    ├── README.md
+    └── 1.problems.py
 ```
 
 Additional folders and learning records will be added as the DSA journey progresses.
 
 ## Day-Wise Learning Progress
 
-| Day | Topics | Status |
-|---|---|---|
-| Day 01 | Initial Python DSA practice | In Progress |
+| Day | Date | Topics / Recorded Work | Status |
+|---|---|---|---|
+| Day 01 | 11-12-2026 | Initial Python DSA practice; six classroom problem demonstrations documented in the day README | Demonstrations recorded; independent solution status not confirmed |
+| Day 02 | 14-12-2026 | If-Else, Write a Function, Python Loops, Python Print, and Fizz Buzz problem references | Problem links recorded; solutions not yet documented |
+
+See [Day 01 Documentation](Day-01~(11-12)/README.md) and [Day 02 Documentation](Day-02~(14-12)/README.md).
 
 ## Coding Platforms
 
@@ -66,6 +73,7 @@ Additional folders and learning records will be added as the DSA journey progres
 - Write clean and readable Python code.
 - Review mistakes and improve solutions.
 - Maintain classroom and independent practice records.
+- Track listed problems separately from attempted and independently solved problems.
 
 ---
 

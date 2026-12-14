@@ -26,7 +26,7 @@
 
 **Practice Schedule:** Every Monday, Wednesday and Friday only.
 
-**Note:** Session numbers follow the scheduled independent practice days. Classroom learning is documented separately.
+**Note:** Session numbers follow the scheduled independent practice days. Classroom learning is documented separately. Day-16 and Day-18 are calendar-based repository folder labels, not new PS session numbers.
 
 ---
 
@@ -97,6 +97,7 @@
 | Membership operators (`in`, `not in`) | — | Practised – PS-08 |
 | String indexing and slicing | — | Practised – PS-08 |
 | String methods (`strip`, `upper`, `lower`, `title`, `split`) | — | Practised – PS-08 |
+| Character counting, word counting, and space counting | 14-12-2026 | Code present in Day-18 Task5.py; vowels, consonants, and digits still pending in committed file |
 
 ---
 
@@ -112,7 +113,8 @@
 8. Practise conditional statements and arithmetic operations.
 9. Improve code readability and error handling.
 10. Strengthen Python string operations and membership operators.
-11. Review and correct the issues identified in PS-08 assignments.
+11. Complete the remaining calculations in the Character and Word Counter assignment.
+12. Record actual DSA attempts and solutions separately from problem links.
 
 ---
 
