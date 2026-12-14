@@ -1,0 +1,1 @@
+print("Written Python Weekly Exam in Practice Session.")
