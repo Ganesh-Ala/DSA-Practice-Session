@@ -21,4 +21,5 @@ print()
 sentence = input("Enter a Sentence: ")
 print(len(sentence))
 print(len(sentence.split()))
-print(sentence.count("h"))
+print(sentence.count(" "))
+
