@@ -1,3 +1,4 @@
+
 # Python DSA – Codegnan Learning Journey
 
 Welcome to my **Python Data Structures and Algorithms (DSA)** learning repository.
@@ -49,8 +50,32 @@ Additional folders and learning records will be added as the DSA journey progres
 |---|---|---|---|
 | Day 01 | 11-12-2026 | Initial Python DSA practice; six classroom problem demonstrations documented in the day README | Demonstrations recorded; independent solution status not confirmed |
 | Day 02 | 14-12-2026 | If-Else, Write a Function, Python Loops, Python Print, and Fizz Buzz problem references | Problem links recorded; solutions not yet documented |
+| Day 03 | 16-12-2026 | Python Lists, Build Array from Permutation, and List Comprehensions | 3 problems solved |
 
 See [Day 01 Documentation](Day-01~(11-12)/README.md) and [Day 02 Documentation](Day-02~(14-12)/README.md).
+
+## Day 03 – Problems Solved (16 December 2026)
+
+| No. | Problem | Platform | Status |
+|---:|---|---|---|
+| 1 | Python Lists | HackerRank | Solved |
+| 2 | Build Array from Permutation | LeetCode | Solved |
+| 3 | List Comprehensions | HackerRank | Solved |
+
+### Problem Links
+
+1. [HackerRank – Python Lists](https://www.hackerrank.com/challenges/python-lists/problem)
+2. [LeetCode – Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/description/)
+3. [HackerRank – List Comprehensions](https://www.hackerrank.com/challenges/list-comprehensions/problem)
+
+### Concepts Practised
+
+- Python Lists
+- List creation and indexing
+- List methods
+- List operations
+- List comprehensions
+- Iteration and problem-solving
 
 ## Coding Platforms
 

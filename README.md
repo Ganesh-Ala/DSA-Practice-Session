@@ -1,3 +1,4 @@
+
 # DSA & Practice Sessions
 
 Welcome to my **Data Structures & Algorithms (DSA) and Practice Sessions** repository.
@@ -13,8 +14,9 @@ DSA-Practice-Session/
 │
 ├── DSA/
 │   ├── README.md
-│   └── Day-01~(11-12)/
-│       └── Problems/
+│   ├── Day-01~(11-12)/
+│   ├── Day-02~(14-12)/
+│   └── Day-03~(16-12)/
 │
 ├── Practice-Session/
 │   ├── README.md
@@ -25,7 +27,9 @@ DSA-Practice-Session/
 │   ├── Day-07~(30-11)/
 │   ├── Day-09~(02-12)/
 │   ├── Day-11~(04-12)/
-│   └── Day-14~(09-12)/
+│   ├── Day-14~(09-12)/
+│   ├── Day-16~(11-12)/
+│   └── Day-18~(14-12)/
 │
 └── README.md
 ```
@@ -37,7 +41,15 @@ This section is dedicated to learning and practising DSA concepts and programmin
 - Organizing problems by learning day.
 - Writing Python solutions.
 - Improving logical thinking and problem-solving skills.
-- Practising coding problems.
+- Practising coding problems on HackerRank and LeetCode.
+
+### DSA Progress
+
+| Day | Date | Topics | Status |
+|---|---|---|---|
+| Day 01 | 11-12-2026 | Initial Python DSA practice | Demonstrations recorded |
+| Day 02 | 14-12-2026 | If-Else, Functions, Loops, Print, Fizz Buzz | Problem links recorded |
+| Day 03 | 16-12-2026 | Python Lists, Array Permutation, List Comprehensions | 3 Problems Solved |
 
 See [DSA Documentation](DSA/README.md).
 
