@@ -18,8 +18,8 @@ Concepts to Use:
 ''')
 print()
 
-sentence = input("Enter a Sentence: ")
+sentence = input("Enter a Sentence: ").lower()
 print(len(sentence))
 print(len(sentence.split()))
 print(sentence.count(" "))
-
+print("aeiou" in len(sentence))
