@@ -9,56 +9,22 @@
 - **Date:** 16 December 2026
 - **Programming Language:** Python
 - **Platforms:** HackerRank and LeetCode
-- **Status:** 3 Problems Solved
 
----
+## Problems Practised
 
-## Problems Solved
-
-| No. | Problem Name | Platform | Status |
-|---:|---|---|---|
-| 1 | Python Lists | HackerRank | Solved |
-| 2 | Build Array from Permutation | LeetCode | Solved |
-| 3 | List Comprehensions | HackerRank | Solved |
+| No. | Problem Name | Platform |
+|---:|---|---|
+| 1 | Python Lists | HackerRank |
+| 2 | Build Array from Permutation | LeetCode |
+| 3 | List Comprehensions | HackerRank |
 
 ## Problem Links
 
-### 1. Python Lists – HackerRank
+1. [Python Lists – HackerRank](https://www.hackerrank.com/challenges/python-lists/problem)
+2. [Build Array from Permutation – LeetCode](https://leetcode.com/problems/build-array-from-permutation/description/)
+3. [List Comprehensions – HackerRank](https://www.hackerrank.com/challenges/list-comprehensions/problem)
 
-[Open Problem](https://www.hackerrank.com/challenges/python-lists/problem)
-
-**Concepts Practised:**
-- Python Lists
-- List creation
-- List indexing
-- List methods
-- List operations
-
-### 2. Build Array from Permutation – LeetCode
-
-[Open Problem](https://leetcode.com/problems/build-array-from-permutation/description/)
-
-**Concepts Practised:**
-- Array indexing
-- List traversal
-- Array manipulation
-- Iteration
-- Problem-solving logic
-
-### 3. List Comprehensions – HackerRank
-
-[Open Problem](https://www.hackerrank.com/challenges/list-comprehensions/problem)
-
-**Concepts Practised:**
-- List comprehensions
-- Nested loops
-- Conditional expressions
-- List creation
-- Iteration
-
----
-
-## Topics Covered
+## Concepts Covered
 
 - Python Lists
 - List creation and indexing
@@ -67,38 +33,20 @@
 - List comprehensions
 - Loops and iteration
 - Conditional expressions
-- Logical thinking and problem-solving
 
-## Learning Outcomes
+## Practice Status
 
-- Practised creating and manipulating Python lists.
-- Improved understanding of list indexing.
-- Applied array manipulation techniques.
-- Practised creating lists using comprehensions.
-- Improved problem-solving skills through coding platforms.
+The three problems were recorded as practised during the DSA session.
 
-## Practice Checklist
+The repository currently contains problem links only. Python solution files have not yet been added.
 
-- [x] Python Lists – HackerRank
-- [x] Build Array from Permutation – LeetCode
-- [x] List Comprehensions – HackerRank
-- [ ] Add Python solution code to the repository.
-- [ ] Review the logic behind each solution.
+## Revision Checklist
+
+- [x] Record Python Lists problem.
+- [x] Record Build Array from Permutation problem.
+- [x] Record List Comprehensions problem.
+- [ ] Add Python solution code.
+- [ ] Review solution logic.
 - [ ] Test solutions with different inputs.
 
----
-
-## Progress Summary
-
-| Metric | Result |
-|---|---:|
-| Total Problems | 3 |
-| Solved | 3 |
-| Pending | 0 |
-| Platforms Used | 2 |
-
 **Learning Approach:** Understand the problem, develop the logic, write Python code, test the solution, and review mistakes.
-
----
-
-*Learning consistently. Solving problems. Improving every day.*
