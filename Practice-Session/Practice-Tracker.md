@@ -1,4 +1,3 @@
-
 # Codegnan Practice Progress Tracker
 
 ## Training Details
@@ -39,7 +38,7 @@ These records are maintained separately until their exact independent practice s
 |---|---|---|---|
 | Day-16 | 11-12-2026 | Written Python Weekly Exam | Recorded |
 | Day-18 | 14-12-2026 | Character and Word Counter – Task 5 | Code recorded; remaining calculations pending |
-| Day-20 | 16-12-2026 | Nested Day-04 folder | Activity details require verification |
+| Day-20 | 16-12-2026 | Student Marks List – Python Lists, indexing and built-in functions | Partially completed; remaining calculations pending |
 | Day-22 | 18-12-2026 | Python Conditional Statements – six programs and supporting PDF | Programs recorded; review pending |
 
 ---
@@ -118,6 +117,11 @@ These records are maintained separately until their exact independent practice s
 | Grade system | 18-12-2026 | Code recorded – Day-22 |
 | Electricity bill calculation | 18-12-2026 | Code recorded – Day-22 |
 | Bonus eligibility | 18-12-2026 | Code recorded – Day-22 |
+| Python Lists and list creation | 16-12-2026 | Practised – Day-20 |
+| List indexing and accessing elements | 16-12-2026 | Practised – Day-20 |
+| `len()`, `sum()`, `max()` and `min()` | 16-12-2026 | Concepts listed; implementation pending |
+| Total and average marks calculation | 16-12-2026 | Pending |
+| Highest and lowest marks calculation | 16-12-2026 | Pending |
 
 ---
 
@@ -136,7 +140,8 @@ These records are maintained separately until their exact independent practice s
 11. Complete the remaining calculations in the Character and Word Counter assignment.
 12. Review all six Conditional Statements programs.
 13. Record actual DSA attempts and solutions separately from problem links.
-14. Confirm the Day-20 nested folder's purpose and organize its documentation.
+14. Complete the Student Marks List program with five subject marks, total, average, highest and lowest marks.
+15. Practise Python Lists, indexing and built-in functions.
 
 ---
 
