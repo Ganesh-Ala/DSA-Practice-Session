@@ -37,24 +37,59 @@ DSA/
 │   ├── README.md
 │   └── problems.py
 │
-└── Day-02~(14-12)/
+├── Day-02~(14-12)/
+│   ├── README.md
+│   └── 1.problems.py
+│
+├── Day-03~(16-12)/
+│   └── README.md
+│
+└── Day-04~(18-12)/
     ├── README.md
-    └── 1.problems.py
+    └── 1.Problems.py
 ```
-
-Additional folders and learning records will be added as the DSA journey progresses.
 
 ## Day-Wise Learning Progress
 
 | Day | Date | Topics / Recorded Work | Status |
 |---|---|---|---|
-| Day 01 | 11-12-2026 | Initial Python DSA practice; six classroom problem demonstrations documented in the day README | Demonstrations recorded; independent solution status not confirmed |
-| Day 02 | 14-12-2026 | If-Else, Write a Function, Python Loops, Python Print, and Fizz Buzz problem references | Problem links recorded; solutions not yet documented |
-| Day 03 | 16-12-2026 | Python Lists, Build Array from Permutation, and List Comprehensions | 3 problems solved |
+| Day 01 | 11-12-2026 | Initial Python DSA practice; six classroom problem demonstrations | Demonstrations recorded |
+| Day 02 | 14-12-2026 | If-Else, Functions, Loops, Print and Fizz Buzz | 5 problem references recorded |
+| Day 03 | 16-12-2026 | Python Lists, Build Array from Permutation, List Comprehensions | 3 problems solved |
+| Day 04 | 18-12-2026 | Python Strings, Mutations, Split and Join, Swap Case, Capitalize the Title | 5 problem references recorded |
 
-See [Day 01 Documentation](Day-01~(11-12)/README.md) and [Day 02 Documentation](Day-02~(14-12)/README.md).
+## Day 01 – Python Fundamentals (11 December 2026)
 
-## Day 03 – Problems Solved (16 December 2026)
+Six problems were demonstrated during the classroom session.
+
+| No. | Problem | Platform |
+|---:|---|---|
+| 1 | Hello World | HackerRank |
+| 2 | Arithmetic Operators | HackerRank |
+| 3 | Python Division | HackerRank |
+| 4 | Mod Divmod | HackerRank |
+| 5 | Power – Mod Power | HackerRank |
+| 6 | Add Two Integers | LeetCode |
+
+**Status:** Classroom demonstrations recorded. Independent solution status not confirmed.
+
+[View Day 01 Documentation](Day-01~(11-12)/README.md)
+
+## Day 02 – Conditional Statements and Loops (14 December 2026)
+
+| No. | Problem | Platform |
+|---:|---|---|
+| 1 | If-Else | HackerRank |
+| 2 | Write a Function | HackerRank |
+| 3 | Python Loops | HackerRank |
+| 4 | Python Print | HackerRank |
+| 5 | Fizz Buzz | LeetCode |
+
+**Status:** Five problem references recorded. Independent solutions not yet documented.
+
+[View Day 02 Documentation](Day-02~(14-12)/README.md)
+
+## Day 03 – Python Lists (16 December 2026)
 
 | No. | Problem | Platform | Status |
 |---:|---|---|---|
@@ -62,20 +97,43 @@ See [Day 01 Documentation](Day-01~(11-12)/README.md) and [Day 02 Documentation](
 | 2 | Build Array from Permutation | LeetCode | Solved |
 | 3 | List Comprehensions | HackerRank | Solved |
 
-### Problem Links
-
-1. [HackerRank – Python Lists](https://www.hackerrank.com/challenges/python-lists/problem)
-2. [LeetCode – Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/description/)
-3. [HackerRank – List Comprehensions](https://www.hackerrank.com/challenges/list-comprehensions/problem)
-
 ### Concepts Practised
 
 - Python Lists
 - List creation and indexing
-- List methods
-- List operations
+- List methods and operations
+- Array manipulation
 - List comprehensions
-- Iteration and problem-solving
+- Loops and iteration
+- Conditional expressions
+
+**Progress:** 3 problems solved.
+
+[View Day 03 Documentation](Day-03~(16-12)/README.md)
+
+## Day 04 – Python Strings (18 December 2026)
+
+### Trainer-Guided Problem Solving
+
+| No. | Problem | Platform |
+|---:|---|---|
+| 1 | What's Your Name? | HackerRank |
+| 2 | Python Mutations | HackerRank |
+| 3 | String Split and Join | HackerRank |
+| 4 | Swap Case | HackerRank |
+| 5 | Capitalize the Title | LeetCode |
+
+### Concepts for Revision
+
+- String input and output
+- String mutation
+- Splitting and joining strings
+- Changing character case
+- String title capitalization
+
+**Status:** Five problem references recorded. Independent completion status is not yet confirmed.
+
+[View Day 04 Documentation](Day-04~(18-12)/README.md)
 
 ## Coding Platforms
 
