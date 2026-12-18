@@ -1,3 +1,4 @@
+
 # Codegnan Practice Sessions
 
 Welcome to my **Codegnan Python Full Stack Development Practice Repository**.
@@ -29,7 +30,20 @@ Practice-Session/
 ├── Day-11~(04-12)/
 ├── Day-14~(09-12)/
 ├── Day-16~(11-12)/
-└── Day-18~(14-12)/
+├── Day-18~(14-12)/
+├── Day-20~(16-12)/
+│   └── Day-04/
+│
+└── Day-22~(18-12)/
+    ├── README.md
+    ├── CONDITIONAL STATEMENTS IN PYTHON.pdf
+    └── Conditionals/
+        ├── 1.+ve, -ve, Zero.py
+        ├── 2.Even or Odd.py
+        ├── 3.Vote Eligibility.py
+        ├── 4.Grade System.py
+        ├── 5.EBill.py
+        └── 6.Bonus Eligibility.py
 ```
 
 ## 📅 Session Details
@@ -45,10 +59,42 @@ Practice-Session/
 | `Day-14~(09-12)` | Python assignment practice – Assignment Operators Demonstration, Student Scholarship Eligibility Checker, Membership Operators Search Program, String Information Display, String Indexing and Slicing, String Operations, and Name Formatting Application |
 | `Day-16~(11-12)` | Practice activity: recorded a written Python weekly exam |
 | `Day-18~(14-12)` | Python assignment practice – Character and Word Counter (Task 5); characters, words, and spaces are currently calculated in the committed code |
+| `Day-20~(16-12)` | Additional folder containing a nested `Day-04` directory; its activity details require separate clarification |
+| `Day-22~(18-12)` | Python Conditional Statements – six programming exercises and supporting PDF material |
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
 
-Each completed session contains its own README documenting the session details, objectives, topics covered, learning outcomes, action items, and next steps. A folder without a session README or with only partial code is documented according to its current committed contents.
+Each session or activity is documented according to the files currently committed in its folder. A folder's calendar-day label does not automatically establish a separate scheduled practice session.
+
+## 📚 Day 22 – Conditional Statements in Python
+
+**Date:** 18 December 2026
+
+### Programs Recorded
+
+| No. | Program | Purpose |
+|---:|---|---|
+| 1 | Positive, Negative or Zero | Identify the number type |
+| 2 | Even or Odd | Check number parity |
+| 3 | Vote Eligibility | Check voting eligibility |
+| 4 | Grade System | Calculate student grade |
+| 5 | Electricity Bill | Calculate electricity charges |
+| 6 | Bonus Eligibility | Check employee bonus eligibility |
+
+### Concepts Practised
+
+- `if`, `elif` and `else`.
+- Comparison operators.
+- Multiple conditions.
+- Input validation and decision-making.
+- Applying conditional logic to real-world examples.
+
+### Supporting Material
+
+- `CONDITIONAL STATEMENTS IN PYTHON.pdf`
+- Python programs inside the `Conditionals` folder.
+
+See [Day 22 Documentation](Day-22~(18-12)/README.md).
 
 ## 📚 Practice Categories
 
@@ -90,7 +136,7 @@ Practice progress is maintained through individual session documentation and a c
 
 **Practice Schedule:** Monday, Wednesday, and Friday.
 
-## 📌 Session Updates
+### Scheduled Practice Session Updates
 
 | Session | Date | Status |
 |---|---|---|
@@ -103,9 +149,20 @@ Practice progress is maintained through individual session documentation and a c
 | PS-07 | 07-12-2026 | Cancelled |
 | PS-08 | 09-12-2026 | Recorded |
 
-**Note:** The Day-16 and Day-18 folders are present in the repository, but they do not by themselves establish that separate scheduled practice sessions took place. Their committed work is described in the Session Details section above. Practice Session numbers follow the independent practice schedule and are separate from regular PFS classroom Day numbers.
+**Important:** Day-16, Day-18, Day-20 and Day-22 are calendar-based repository folder labels. They do not automatically represent additional PS session numbers. Practice Session numbers follow the independent practice schedule and remain separate from regular PFS classroom Day numbers.
 
-**My Goal:** Become confident in programming, problem-solving, development workflows, and real-world project building.
+Track detailed progress in [Practice Tracker](Practice-Tracker.md).
+
+## 🎯 My Goals
+
+1. Become confident in Python programming.
+2. Improve logical thinking and problem-solving.
+3. Strengthen debugging skills.
+4. Practise Git and GitHub workflows.
+5. Revise classroom concepts regularly.
+6. Build practical mini-projects.
+7. Maintain consistent learning documentation.
+8. Develop skills for real-world software development.
 
 ---
 
