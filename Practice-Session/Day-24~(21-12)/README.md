@@ -19,8 +19,8 @@ Today's practice focused on applying Python conditional statements to real-world
 |---:|---|---|
 | 7 | ATM Withdrawal Validation System | Code Recorded |
 | 8 | Online Shopping Discount and Delivery System | Code Recorded |
-| 9 | Hospital Patient Billing and Consultation System | Review Required |
-| 10 | Smart Loan Eligibility and EMI Estimation System | Solution Pending |
+| 9 | Hospital Patient Billing and Consultation System | Code Updated; Testing Pending |
+| 10 | Smart Loan Eligibility and EMI Estimation System | Solution Added; Testing Pending |
 
 ## Concepts Covered
 
@@ -48,8 +48,8 @@ All programs are maintained inside the `Conditions/` folder.
 
 - [x] Record ATM withdrawal validation program.
 - [x] Record online shopping discount program.
-- [ ] Improve hospital billing input validation.
-- [ ] Complete the loan eligibility and EMI program.
+- [x] Improve hospital billing input validation.
+- [x] Complete the loan eligibility and EMI program.
 - [ ] Test all programs with valid and invalid inputs.
 - [ ] Review the conditional logic and calculations.
 
