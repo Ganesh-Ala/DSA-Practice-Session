@@ -31,3 +31,45 @@ Concepts to Use:
 ''')
 print()
 
+
+print("\n--- Loan Eligibility and EMI Estimation System ---")
+
+name = input("Enter Applicant Name: ")
+age = int(input("Enter Applicant Age: "))
+salary = float(input("Enter Monthly Salary: "))
+commitments = float(input("Enter Existing Monthly Loan Commitments: "))
+loan_amount = float(input("Enter Requested Loan Amount: "))
+credit_score = int(input("Enter Credit Score: "))
+
+# Validate input values
+if age <= 0 or salary <= 0 or commitments < 0 or loan_amount <= 0 or credit_score < 0:
+    print("\nInvalid input. Please enter valid values.")
+
+else:
+    # Check eligibility conditions
+    if age < 21 or age > 60:
+        print("\nLoan Rejected: Applicant age must be between 21 and 60.")
+
+    elif salary < 25000:
+        print("\nLoan Rejected: Monthly salary must be at least Rs. 25,000.")
+
+    elif credit_score < 650:
+        print("\nLoan Rejected: Credit score must be at least 650.")
+
+    elif commitments > salary * 0.40:
+        print("\nLoan Rejected: Existing commitments exceed 40% of salary.")
+
+    elif loan_amount > salary * 20:
+        print("\nLoan Rejected: Requested loan exceeds 20 times monthly salary.")
+
+    else:
+        emi = loan_amount / 60
+
+        print("\n--- Loan Approval Details ---")
+        print(f"Applicant Name: {name}")
+        print(f"Monthly Salary: Rs. {salary:.2f}")
+        print(f"Requested Loan: Rs. {loan_amount:.2f}")
+        print(f"Credit Score: {credit_score}")
+        print("Loan Status: APPROVED")
+        print(f"Estimated Monthly EMI: Rs. {emi:.2f}")
+        print("Estimated Repayment Period: 60 Months")

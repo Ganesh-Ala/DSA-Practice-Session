@@ -23,6 +23,8 @@
 | PS-06 | 04-12-2026 | Friday | Mathematical Operations, Number Comparison & Employee Salary Calculator | Python Coding & Assignment Practice | Recorded |
 | PS-07 | 07-12-2026 | Monday | Practice Session Cancelled | Independent Practice | Cancelled |
 | PS-08 | 09-12-2026 | Wednesday | Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Python Coding & Assignment Practice | Recorded |
+| PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications (ATM, Shopping, Hospital Billing & Loan EMI) | Python Coding & Assignment Practice | Recorded; review pending |
+
 
 **Practice Schedule:** Monday, Wednesday and Friday only.
 
@@ -40,6 +42,8 @@ These records are maintained separately until their exact independent practice s
 | Day-18 | 14-12-2026 | Character and Word Counter – Task 5 | Code recorded; remaining calculations pending |
 | Day-20 | 16-12-2026 | Student Marks List – Python Lists, indexing and built-in functions | Partially completed; remaining calculations pending |
 | Day-22 | 18-12-2026 | Python Conditional Statements – six programs and supporting PDF | Programs recorded; review pending |
+| Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs 7–8 recorded; Program 9 improved; Program 10 solution added; testing pending |
+
 
 ---
 
@@ -122,6 +126,11 @@ These records are maintained separately until their exact independent practice s
 | `len()`, `sum()`, `max()` and `min()` | 16-12-2026 | Concepts listed; implementation pending |
 | Total and average marks calculation | 16-12-2026 | Pending |
 | Highest and lowest marks calculation | 16-12-2026 | Pending |
+| ATM withdrawal validation | 21-12-2026 | Code recorded; testing pending – Day-24 |
+| Shopping discount and delivery calculation | 21-12-2026 | Code recorded; testing pending – Day-24 |
+| Hospital patient billing and input validation | 21-12-2026 | Improved; testing pending – Day-24 |
+| Loan eligibility and EMI estimation | 21-12-2026 | Solution added; testing pending – Day-24 |
+
 
 ---
 
@@ -142,6 +151,8 @@ These records are maintained separately until their exact independent practice s
 13. Record actual DSA attempts and solutions separately from problem links.
 14. Complete the Student Marks List program with five subject marks, total, average, highest and lowest marks.
 15. Practise Python Lists, indexing and built-in functions.
+16. Test all four Day-24 conditional statement programs with valid and invalid inputs.
+
 
 ---
 
