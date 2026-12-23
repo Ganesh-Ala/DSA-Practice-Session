@@ -115,6 +115,33 @@ Each session or activity is documented according to the files currently committe
 
 See [Day 22 Documentation](Day-22~(18-12)/README.md).
 
+
+## 📚 Day 26 – Python Loop-Based Coding & Interview Problems
+
+**Date:** 23 December 2026
+
+### Problems Recorded
+
+1. Sum of All Elements
+2. Find the Largest Element
+3. Find the Smallest Element
+4. Count Even and Odd Numbers
+5. Reverse a List
+6. Find Second Largest Element
+
+### Concepts Practised
+
+- For loops and list traversal.
+- List indexing and insertion.
+- Accumulator and counter variables.
+- Conditional statements inside loops.
+- Comparison and modulus operators.
+
+**Status:** Six Python files recorded. Execution and edge-case testing pending.
+
+See [Day 26 Documentation](Day-26~(23-12)/README.md).
+
+
 ## 📚 Practice Categories
 
 - Python Coding Practice
