@@ -24,6 +24,8 @@
 | PS-07 | 07-12-2026 | Monday | Practice Session Cancelled | Independent Practice | Cancelled |
 | PS-08 | 09-12-2026 | Wednesday | Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Python Coding & Assignment Practice | Recorded |
 | PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications (ATM, Shopping, Hospital Billing & Loan EMI) | Python Coding & Assignment Practice | Recorded; review pending |
+| PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
+
 
 
 **Practice Schedule:** Monday, Wednesday and Friday only.
@@ -43,6 +45,8 @@ These records are maintained separately until their exact independent practice s
 | Day-20 | 16-12-2026 | Student Marks List – Python Lists, indexing and built-in functions | Partially completed; remaining calculations pending |
 | Day-22 | 18-12-2026 | Python Conditional Statements – six programs and supporting PDF | Programs recorded; review pending |
 | Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs 7–8 recorded; Program 9 improved; Program 10 solution added; testing pending |
+| Day-26 | 23-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Six Python files recorded; execution and testing pending |
+
 
 
 ---
@@ -130,6 +134,11 @@ These records are maintained separately until their exact independent practice s
 | Shopping discount and delivery calculation | 21-12-2026 | Code recorded; testing pending – Day-24 |
 | Hospital patient billing and input validation | 21-12-2026 | Improved; testing pending – Day-24 |
 | Loan eligibility and EMI estimation | 21-12-2026 | Solution added; testing pending – Day-24 |
+| Loop-based sum of list elements | 23-12-2026 | Code recorded; testing pending – Day-26 |
+| Finding largest and smallest elements using loops | 23-12-2026 | Code recorded; testing pending – Day-26 |
+| Counting even and odd elements | 23-12-2026 | Code recorded; testing pending – Day-26 |
+| Reversing a list using iteration | 23-12-2026 | Code recorded; testing pending – Day-26 |
+| Finding the second-largest distinct element | 23-12-2026 | Code recorded; edge-case testing pending – Day-26 |
 
 
 ---
@@ -152,7 +161,9 @@ These records are maintained separately until their exact independent practice s
 14. Complete the Student Marks List program with five subject marks, total, average, highest and lowest marks.
 15. Practise Python Lists, indexing and built-in functions.
 16. Test all four Day-24 conditional statement programs with valid and invalid inputs.
-
+17. Complete Problems 07–10 from the Day-26 collection.
+18. Execute and test Problems 01–06 with normal and edge-case inputs.
+19. Practise solving loop-based list problems independently.
 
 ---
 

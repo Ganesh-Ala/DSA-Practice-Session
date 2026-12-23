@@ -34,16 +34,33 @@ Practice-Session/
 ├── Day-20~(16-12)/
 │   └── Day-04/
 │
-└── Day-22~(18-12)/
+├── Day-22~(18-12)/
+│    ├── README.md
+│    ├── CONDITIONAL STATEMENTS IN PYTHON.pdf
+│    └── Conditionals/
+│        ├── 1.+ve, -ve, Zero.py
+│        ├── 2.Even or Odd.py
+│        ├── 3.Vote Eligibility.py
+│        ├── 4.Grade System.py
+│        ├── 5.EBill.py
+│        └── 6.Bonus Eligibility.py
+│
+├── Day-24~(21-12)/
+│   ├── README.md
+│   └── Conditions/
+│
+└── Day-26~(23-12)/
     ├── README.md
-    ├── CONDITIONAL STATEMENTS IN PYTHON.pdf
-    └── Conditionals/
-        ├── 1.+ve, -ve, Zero.py
-        ├── 2.Even or Odd.py
-        ├── 3.Vote Eligibility.py
-        ├── 4.Grade System.py
-        ├── 5.EBill.py
-        └── 6.Bonus Eligibility.py
+    └── 50 Python Loop-Based Coding & Interview Problems/
+        ├── README.md
+        └── 01–10/
+            ├── README.md
+            ├── 01. Sum of all elements.py
+            ├── 02. Find the largest element.py
+            ├── 03. Find the smallest element.py
+            ├── 04. Count even and odd numbers.py
+            ├── 05. Reverse a list.py
+            └── 06. Find second largest element.py
 ```
 
 ## 📅 Session Details
@@ -61,6 +78,8 @@ Practice-Session/
 | `Day-18~(14-12)` | Python assignment practice – Character and Word Counter (Task 5); characters, words, and spaces are currently calculated in the committed code |
 | `Day-20~(16-12)` | Additional folder containing a nested `Day-04` directory; its activity details require separate clarification |
 | `Day-22~(18-12)` | Python Conditional Statements – six programming exercises and supporting PDF material |
+| `Day-26~(23-12)` | Python Loop-Based Coding & Interview Problems – first six solutions recorded from a 50-problem collection |
+
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
 
@@ -148,6 +167,7 @@ Practice progress is maintained through individual session documentation and a c
 | PS-06 | 04-12-2026 | Recorded |
 | PS-07 | 07-12-2026 | Cancelled |
 | PS-08 | 09-12-2026 | Recorded |
+| PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
 
 **Important:** Day-16, Day-18, Day-20 and Day-22 are calendar-based repository folder labels. They do not automatically represent additional PS session numbers. Practice Session numbers follow the independent practice schedule and remain separate from regular PFS classroom Day numbers.
 
