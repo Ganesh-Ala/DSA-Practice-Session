@@ -23,4 +23,3 @@ for num in lst:
         sec_larg = num
 
 print(sec_larg)
-    
