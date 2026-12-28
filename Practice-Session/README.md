@@ -50,17 +50,41 @@ Practice-Session/
 │   └── Conditions/
 │
 └── Day-26~(23-12)/
-    ├── README.md
-    └── 50 Python Loop-Based Coding & Interview Problems/
-        ├── README.md
-        └── 01–10/
-            ├── README.md
-            ├── 01. Sum of all elements.py
-            ├── 02. Find the largest element.py
-            ├── 03. Find the smallest element.py
-            ├── 04. Count even and odd numbers.py
-            ├── 05. Reverse a list.py
-            └── 06. Find second largest element.py
+│    ├── README.md
+│    └── 50 Python Loop-Based Coding & Interview Problems/
+│        ├── README.md
+│        └── 01–10/
+│            ├── README.md
+│            ├── 01. Sum of all elements.py
+│            ├── 02. Find the largest element.py
+│            ├── 03. Find the smallest element.py
+│            ├── 04. Count even and odd numbers.py
+│            ├── 05. Reverse a list.py
+│            └── 06. Find second largest element.py
+│
+├── Day-29~(28-12)/
+│   ├── README.md
+│   ├── 07-10/
+│   │   ├── 07. Count positive, negative and zero.py
+│   │   ├── 08. Remove duplicates.py
+│   │   ├── 09. Find duplicate elements.py
+│   │   └── 10. Rotate list left by one position.py
+│   └── 11-20/
+│       ├── 11. Count vowels and consonants.py
+│       ├── 12. Reverse a string.py
+│       └── 13. Check palindrome.py
+│
+│
+│
+│
+│
+│
+│
+│
+│
+│
+│
+└── Future Day's will be Updated Here !
 ```
 
 ## 📅 Session Details
@@ -153,6 +177,35 @@ See [Day 26 Documentation](Day-26~(23-12)/README.md).
 - Additional Self-Learning
 - Project Practice
 - Professional Development
+
+## 📚 Day 29 – Python Loop-Based Coding & Interview Problems
+
+**Date:** 28 December 2026
+
+### Problems Recorded
+
+**Group 07–10**
+- Count Positive, Negative and Zero
+- Remove Duplicates
+- Find Duplicate Elements
+- Rotate List Left by One Position
+
+**Group 11–20**
+- Count Vowels and Consonants
+- Reverse a String
+- Check Palindrome
+
+### Concepts Practised
+
+- Loop-based list processing.
+- Duplicate detection.
+- List methods and membership operators.
+- String traversal and reversal.
+- Palindrome checking.
+
+**Status:** Seven Python files recorded. Code review and testing pending.
+
+See [Day 29 Documentation](Day-29~(28-12)/README.md).
 
 ## 📈 Learning Approach
 

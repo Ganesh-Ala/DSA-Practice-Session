@@ -25,6 +25,7 @@
 | PS-08 | 09-12-2026 | Wednesday | Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Python Coding & Assignment Practice | Recorded |
 | PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications (ATM, Shopping, Hospital Billing & Loan EMI) | Python Coding & Assignment Practice | Recorded; review pending |
 | PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
+| PS-11 | 28-12-2026 | Monday | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Python Coding & Problem Solving | Seven files recorded; review pending |
 
 
 
@@ -46,6 +47,7 @@ These records are maintained separately until their exact independent practice s
 | Day-22 | 18-12-2026 | Python Conditional Statements – six programs and supporting PDF | Programs recorded; review pending |
 | Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs 7–8 recorded; Program 9 improved; Program 10 solution added; testing pending |
 | Day-26 | 23-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Six Python files recorded; execution and testing pending |
+| Day-29 | 28-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Seven Python files recorded; code review and testing pending |
 
 
 
@@ -139,6 +141,14 @@ These records are maintained separately until their exact independent practice s
 | Counting even and odd elements | 23-12-2026 | Code recorded; testing pending – Day-26 |
 | Reversing a list using iteration | 23-12-2026 | Code recorded; testing pending – Day-26 |
 | Finding the second-largest distinct element | 23-12-2026 | Code recorded; edge-case testing pending – Day-26 |
+| Positive, negative and zero counting | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Removing duplicate list elements | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Finding duplicate elements in a list | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Left rotation of a list | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Counting vowels and consonants | 28-12-2026 | Code recorded; character classification review pending – Day-29 |
+| Reversing a string using a loop | 28-12-2026 | Code recorded; output formatting review pending – Day-29 |
+| Checking a palindrome | 28-12-2026 | Code recorded; testing pending – Day-29 |
+
 
 
 ---
@@ -164,6 +174,10 @@ These records are maintained separately until their exact independent practice s
 17. Complete Problems 07–10 from the Day-26 collection.
 18. Execute and test Problems 01–06 with normal and edge-case inputs.
 19. Practise solving loop-based list problems independently.
+20. Review and correct Problems 07–13 from Day-29.
+21. Test list-based problems with empty lists, duplicate values and repeated elements.
+22. Test string programs with uppercase letters, spaces, digits and special characters.
+23. Continue the remaining Problems 14–20 in the 50-problem collection.
 
 ---
 
