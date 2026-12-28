@@ -103,6 +103,7 @@ Practice-Session/
 | `Day-20~(16-12)` | Additional folder containing a nested `Day-04` directory; its activity details require separate clarification |
 | `Day-22~(18-12)` | Python Conditional Statements – six programming exercises and supporting PDF material |
 | `Day-26~(23-12)` | Python Loop-Based Coding & Interview Problems – first six solutions recorded from a 50-problem collection |
+| `Day-29~(28-12)` | Python Loop-Based Coding & Interview Problems – Problems 07–13, covering list manipulation and string operations |
 
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
