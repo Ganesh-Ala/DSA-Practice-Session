@@ -15,7 +15,7 @@ n = int(input('Input: '))
 even_sum = 0
 odd_sum = 0
 
-for num in range(1, n):
+for num in range(1, n+1):
     if num % 2 == 0:
         even_sum += num
     else:

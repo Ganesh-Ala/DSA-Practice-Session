@@ -13,4 +13,6 @@ print()
 n = int(input('Input: '))
 
 for num in range(n, 0, -1):
-    print(num)
+    print(num, end=' ')
+
+print()

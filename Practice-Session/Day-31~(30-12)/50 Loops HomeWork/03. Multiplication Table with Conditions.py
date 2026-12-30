@@ -12,6 +12,11 @@ print()
 
 num = int(input('Input: '))
 
-for n in range(1, 11):
-    if (num * n) % 2 == 0:
-        print(f"{num} * {n} = {num*n}")
+for multiplier in range(1, 11):
+
+    result = num * multiplier
+
+    if result % 2 == 0:
+        print(result, end=' ')
+
+print()

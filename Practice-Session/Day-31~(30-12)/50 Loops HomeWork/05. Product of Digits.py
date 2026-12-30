@@ -12,14 +12,34 @@ print()
 
 num = int(input('Input: '))
 
-product = 1
+original_num = num
+sum_of_factorials = 0
 
-if num == 0:
-    product = 0
+if num < 0:
+
+    print('Not a Strong Number')
+
 else:
-    while num > 0:
-        digit = num % 10
-        product *= digit
-        num //= 10
 
-print(product)
+    if num == 0:
+        sum_of_factorials = 1
+
+    else:
+        while num > 0:
+
+            digit = num % 10
+
+            factorial = 1
+
+            for i in range(1, digit + 1):
+                factorial *= i
+
+            sum_of_factorials += factorial
+
+            num //= 10
+
+    if sum_of_factorials == original_num:
+        print('Strong Number')
+
+    else:
+        print('Not a Strong Number')

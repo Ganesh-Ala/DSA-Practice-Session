@@ -11,11 +11,12 @@ Expected Output
 ''')
 print()
 
-num = int(input('Input: '))
+num = abs(int(input('Input: ')))
 
 count = 0
 
 while num > 0:
+
     digit = num % 10
 
     if digit > 5:
