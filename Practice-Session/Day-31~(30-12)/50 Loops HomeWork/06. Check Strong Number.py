@@ -10,8 +10,29 @@ Not a Strong Number
 ''')
 print()
 
-num = 1
+num = int(input('Input: '))
 
-while num <= 5:
-    num += 1
-    print(num)
+original_num = num
+sum_of_factorials = 0
+
+if num < 0:
+    print('Not a Strong Number')
+else:
+    if num == 0:
+        sum_of_factorials = 1
+    else:
+        while num > 0:
+            digit = num % 10
+
+            factorial = 1
+
+            for i in range(1, digit + 1):
+                factorial *= i
+
+            sum_of_factorials += factorial
+            num //= 10
+
+    if sum_of_factorials == original_num:
+        print('Strong Number')
+    else:
+        print('Not a Strong Number')
