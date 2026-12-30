@@ -15,61 +15,6 @@ Section 1 – Basic Loops and Number Operations
 
 
 
-2. Sum of Even and Odd Numbers
-Accept N and calculate the sum of even numbers and odd numbers separately between 1 and N.
-Explanation: Use a loop to visit every number. Check divisibility by 2 and update the corresponding sum.
-Input
-Expected Output
-10
-Even Sum: 30, Odd Sum: 25
-5
-Even Sum: 6, Odd Sum: 9
-
-
-3. Multiplication Table with Conditions
-Accept a number N and print its multiplication table from 1 to 10. Display only the results that are even.
-Explanation: Generate each multiplication result inside a loop. Use an if condition to check whether the result is even.
-Input
-Expected Output
-5
-10 20 30 40 50
-3
-6 12 18 24 30
-
-
-4. Count Digits Greater Than 5
-Accept an integer and count how many digits are greater than 5.
-Explanation: Extract the last digit using % 10, check whether it is greater than 5, and remove it using // 10.
-Input
-Expected Output
-786542
-3
-12345
-0
-
-
-5. Product of Digits
-Accept an integer and calculate the product of all its digits.
-Explanation: Extract every digit and multiply it into a variable initialized to 1. Handle zero separately.
-Input
-Expected Output
-234
-24
-105
-0
-
-
-6. Check Strong Number
-Accept a number and check whether it is a strong number. A strong number is equal to the sum of the factorials of its digits.
-Explanation: Extract each digit, calculate its factorial using an inner loop, and add the factorials. Compare the final sum with the original number.
-Input
-Expected Output
-145
-Strong Number
-123
-Not a Strong Number
-
-
 7. Find GCD of Two Numbers
 Accept two integers and find their greatest common divisor without using math.gcd().
 Explanation: Use a loop to check common divisors or implement the Euclidean algorithm using repeated remainder operations.

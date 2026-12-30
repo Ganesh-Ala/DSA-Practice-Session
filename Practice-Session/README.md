@@ -74,7 +74,16 @@ Practice-Session/
 │       ├── 12. Reverse a string.py
 │       └── 13. Check palindrome.py
 │
-│
+├── Day-31~(30-12)/
+│   ├── README.md
+│   └── 50 Loops HomeWork/
+│       ├── 00.py
+│       ├── 01. Print Numbers in Reverse Order.py
+│       ├── 02. Sum of Even and Odd Numbers.py
+│       ├── 03. Multiplication Table with Conditions.py
+│       ├── 04. Count Digits Greater Than 5.py
+│       ├── 05. Product of Digits.py
+│       └── 06. Check Strong Number.py
 │
 │
 │
@@ -104,6 +113,8 @@ Practice-Session/
 | `Day-22~(18-12)` | Python Conditional Statements – six programming exercises and supporting PDF material |
 | `Day-26~(23-12)` | Python Loop-Based Coding & Interview Problems – first six solutions recorded from a 50-problem collection |
 | `Day-29~(28-12)` | Python Loop-Based Coding & Interview Problems – Problems 07–13, covering list manipulation and string operations |
+| `Day-31~(30-12)` | Python Loop-Based Programming – 50 Loops Homework, Problems 01–06 |
+
 
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
@@ -207,6 +218,35 @@ See [Day 26 Documentation](Day-26~(23-12)/README.md).
 **Status:** Seven Python files recorded. Code review and testing pending.
 
 See [Day 29 Documentation](Day-29~(28-12)/README.md).
+
+
+## 📚 Day 31 – Python Loop-Based Programming Problems
+
+**Date:** 30 December 2026
+
+### Problems Recorded
+
+1. Print Numbers in Reverse Order
+2. Sum of Even and Odd Numbers
+3. Multiplication Table with Conditions
+4. Count Digits Greater Than 5
+5. Product of Digits
+6. Check Strong Number
+
+### Concepts Practised
+
+- For loops and while loops.
+- Range and loop control.
+- Conditional statements inside loops.
+- Even and odd number calculations.
+- Digit extraction using modulus and integer division.
+- Counter and accumulator variables.
+- Nested loops and factorial calculations.
+
+**Status:** Six individual Python files and the original 50-problem worksheet recorded. Code review identified corrections pending.
+
+See [Day 31 Documentation](Day-31~(30-12)/README.md).
+
 
 ## 📈 Learning Approach
 

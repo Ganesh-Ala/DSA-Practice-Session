@@ -26,6 +26,8 @@
 | PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications (ATM, Shopping, Hospital Billing & Loan EMI) | Python Coding & Assignment Practice | Recorded; review pending |
 | PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
 | PS-11 | 28-12-2026 | Monday | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Python Coding & Problem Solving | Seven files recorded; review pending |
+| PS-12 | 30-12-2026 | Wednesday | Python Loop-Based Programming – Problems 01–06 | Python Coding & Problem Solving | Six files recorded; corrections and testing pending |
+
 
 
 
@@ -48,6 +50,8 @@ These records are maintained separately until their exact independent practice s
 | Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs 7–8 recorded; Program 9 improved; Program 10 solution added; testing pending |
 | Day-26 | 23-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Six Python files recorded; execution and testing pending |
 | Day-29 | 28-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Seven Python files recorded; code review and testing pending |
+| Day-31 | 30-12-2026 | Python 50 Loops Homework – Problems 01–06 | Six Python files recorded; code review and testing pending |
+
 
 
 
@@ -148,6 +152,14 @@ These records are maintained separately until their exact independent practice s
 | Counting vowels and consonants | 28-12-2026 | Code recorded; character classification review pending – Day-29 |
 | Reversing a string using a loop | 28-12-2026 | Code recorded; output formatting review pending – Day-29 |
 | Checking a palindrome | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Printing numbers in reverse using a for loop | 30-12-2026 | Code recorded; testing pending – Day-31 |
+| Sum of even and odd numbers using loops | 30-12-2026 | Code recorded; range correction pending – Day-31 |
+| Conditional multiplication table | 30-12-2026 | Code recorded; testing pending – Day-31 |
+| Counting digits greater than 5 | 30-12-2026 | Code recorded; negative input handling pending – Day-31 |
+| Product of digits using a while loop | 30-12-2026 | Code recorded; testing pending – Day-31 |
+| Strong Number and factorial of digits | 30-12-2026 | Implementation correction required – Day-31 |
+| Digit extraction using `% 10` and `// 10` | 30-12-2026 | Practised in Programs 04 and 05 – Day-31 |
+
 
 
 
@@ -178,6 +190,12 @@ These records are maintained separately until their exact independent practice s
 21. Test list-based problems with empty lists, duplicate values and repeated elements.
 22. Test string programs with uppercase letters, spaces, digits and special characters.
 23. Continue the remaining Problems 14–20 in the 50-problem collection.
+24. Correct and test Day-31 Problems 01–06.
+25. Fix the range in Problem 02 so the calculation includes N.
+26. Review digit extraction and negative number handling in Problems 04 and 05.
+27. Implement Strong Number checking in Problem 06 using nested loops and factorial calculations.
+28. Continue Problems 07–10 from the 50 Loops Homework collection.
+29. Execute every program using the supplied test cases and relevant boundary cases.
 
 ---
 
