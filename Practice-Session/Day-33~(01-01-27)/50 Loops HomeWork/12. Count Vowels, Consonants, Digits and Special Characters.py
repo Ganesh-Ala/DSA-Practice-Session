@@ -18,16 +18,18 @@ digit = 0
 symbol = 0
 
 for ch in word:
-    if ch.lower() in 'aeiou':
-        vowel += 1
-    elif ch.isalpha() and 'a' or 'e' or 'i' or 'o' or 'u' not in ch:
-        consonant += 1
+
+    if ch.isalpha():
+
+        if ch.lower() in 'aeiou':
+            vowel += 1
+        else:
+            consonant += 1
+
     elif ch.isdigit():
         digit += 1
+
     else:
         symbol += 1
 
-print(vowel)
-print(consonant)
-print(digit)
-print(symbol)
+print(f"Vowels: {vowel}, Consonants: {consonant}, Digits: {digit}, Special: {symbol}")

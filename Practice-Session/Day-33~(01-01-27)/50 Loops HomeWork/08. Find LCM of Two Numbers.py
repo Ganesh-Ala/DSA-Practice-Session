@@ -13,15 +13,21 @@ print()
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
-if a > b:
-    lcm = a
+if a == 0 or b == 0:
+    lcm = 0
 else:
-    lcm = b
+    a = abs(a)
+    b = abs(b)
 
-while True:
-    if lcm % a == 0 and lcm % b == 0:
-        break
+    if a > b:
+        lcm = a
+    else:
+        lcm = b
 
-    lcm += max(a, b)
+    while True:
+        if lcm % a == 0 and lcm % b == 0:
+            break
+
+        lcm += max(a, b)
 
 print("LCM:", lcm)

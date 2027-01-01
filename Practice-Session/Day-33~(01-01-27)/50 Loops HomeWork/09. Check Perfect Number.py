@@ -14,11 +14,12 @@ num = int(input("Enter a number: "))
 
 total = 0
 
-for n in range(1, num):
-    if num % n == 0:
-        total += n
+if num > 1:
+    for n in range(1, num):
+        if num % n == 0:
+            total += n
 
-if total == num:
+if total == num and num > 1:
     print("Perfect Number")
 else:
     print("Not a Perfect Number")
