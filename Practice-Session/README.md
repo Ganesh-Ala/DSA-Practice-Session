@@ -1,4 +1,3 @@
-
 # Codegnan Practice Sessions
 
 Welcome to my **Codegnan Python Full Stack Development Practice Repository**.
@@ -35,32 +34,32 @@ Practice-Session/
 │   └── Day-04/
 │
 ├── Day-22~(18-12)/
-│    ├── README.md
-│    ├── CONDITIONAL STATEMENTS IN PYTHON.pdf
-│    └── Conditionals/
-│        ├── 1.+ve, -ve, Zero.py
-│        ├── 2.Even or Odd.py
-│        ├── 3.Vote Eligibility.py
-│        ├── 4.Grade System.py
-│        ├── 5.EBill.py
-│        └── 6.Bonus Eligibility.py
+│   ├── README.md
+│   ├── CONDITIONAL STATEMENTS IN PYTHON.pdf
+│   └── Conditionals/
+│       ├── 1.+ve, -ve, Zero.py
+│       ├── 2.Even or Odd.py
+│       ├── 3.Vote Eligibility.py
+│       ├── 4.Grade System.py
+│       ├── 5.EBill.py
+│       └── 6.Bonus Eligibility.py
 │
 ├── Day-24~(21-12)/
 │   ├── README.md
 │   └── Conditions/
 │
-└── Day-26~(23-12)/
-│    ├── README.md
-│    └── 50 Python Loop-Based Coding & Interview Problems/
-│        ├── README.md
-│        └── 01–10/
-│            ├── README.md
-│            ├── 01. Sum of all elements.py
-│            ├── 02. Find the largest element.py
-│            ├── 03. Find the smallest element.py
-│            ├── 04. Count even and odd numbers.py
-│            ├── 05. Reverse a list.py
-│            └── 06. Find second largest element.py
+├── Day-26~(23-12)/
+│   ├── README.md
+│   └── 50 Python Loop-Based Coding & Interview Problems/
+│       ├── README.md
+│       └── 01–10/
+│           ├── README.md
+│           ├── 01. Sum of all elements.py
+│           ├── 02. Find the largest element.py
+│           ├── 03. Find the smallest element.py
+│           ├── 04. Count even and odd numbers.py
+│           ├── 05. Reverse a list.py
+│           └── 06. Find second largest element.py
 │
 ├── Day-29~(28-12)/
 │   ├── README.md
@@ -85,13 +84,15 @@ Practice-Session/
 │       ├── 05. Product of Digits.py
 │       └── 06. Check Strong Number.py
 │
-│
-│
-│
-│
-│
-│
-│
+├── Day-33~(01-01-27)/
+│   ├── README.md
+│   └── 50 Loops HomeWork/
+│       ├── 07. Find GCD of Two Numbers.py
+│       ├── 08. Find LCM of Two Numbers.py
+│       ├── 09. Check Perfect Number.py
+│       ├── 10. Find Prime Numbers Between Two Numbers.py
+│       ├── 11. Count Uppercase and Lowercase Characters.py
+│       └── 12. Count Vowels, Consonants, Digits and Special Characters.py
 │
 └── Future Day's will be Updated Here !
 ```
@@ -108,14 +109,13 @@ Practice-Session/
 | `Day-11~(04-12)` | Python assignment practice – Mathematical Operations Calculator, Number Comparison Program, and Employee Salary Calculator |
 | `Day-14~(09-12)` | Python assignment practice – Assignment Operators Demonstration, Student Scholarship Eligibility Checker, Membership Operators Search Program, String Information Display, String Indexing and Slicing, String Operations, and Name Formatting Application |
 | `Day-16~(11-12)` | Practice activity: recorded a written Python weekly exam |
-| `Day-18~(14-12)` | Python assignment practice – Character and Word Counter (Task 5); characters, words, and spaces are currently calculated in the committed code |
-| `Day-20~(16-12)` | Additional folder containing a nested `Day-04` directory; its activity details require separate clarification |
+| `Day-18~(14-12)` | Python assignment practice – Character and Word Counter (Task 5) |
+| `Day-20~(16-12)` | Additional folder containing a nested `Day-04` directory |
 | `Day-22~(18-12)` | Python Conditional Statements – six programming exercises and supporting PDF material |
-| `Day-26~(23-12)` | Python Loop-Based Coding & Interview Problems – first six solutions recorded from a 50-problem collection |
-| `Day-29~(28-12)` | Python Loop-Based Coding & Interview Problems – Problems 07–13, covering list manipulation and string operations |
-| `Day-31~(30-12)` | Python Loop-Based Programming – 50 Loops Homework, Problems 01–06 |
-
-
+| `Day-26~(23-12)` | Python Loop-Based Coding & Interview Problems – Problems 01–06 |
+| `Day-29~(28-12)` | Python Loop-Based Coding & Interview Problems – Problems 07–13 |
+| `Day-31~(30-12)` | Python 50 Loops Homework – Problems 01–06 |
+| `Day-33~(01-01-27)` | Python 50 Loops Homework – Problems 07–12 |
 
 **Note:** PS-07 (07-12-2026) was cancelled. No practice folder was created for this session.
 
@@ -151,7 +151,6 @@ Each session or activity is documented according to the files currently committe
 
 See [Day 22 Documentation](Day-22~(18-12)/README.md).
 
-
 ## 📚 Day 26 – Python Loop-Based Coding & Interview Problems
 
 **Date:** 23 December 2026
@@ -177,7 +176,6 @@ See [Day 22 Documentation](Day-22~(18-12)/README.md).
 
 See [Day 26 Documentation](Day-26~(23-12)/README.md).
 
-
 ## 📚 Practice Categories
 
 - Python Coding Practice
@@ -197,12 +195,14 @@ See [Day 26 Documentation](Day-26~(23-12)/README.md).
 ### Problems Recorded
 
 **Group 07–10**
+
 - Count Positive, Negative and Zero
 - Remove Duplicates
 - Find Duplicate Elements
 - Rotate List Left by One Position
 
 **Group 11–20**
+
 - Count Vowels and Consonants
 - Reverse a String
 - Check Palindrome
@@ -215,10 +215,9 @@ See [Day 26 Documentation](Day-26~(23-12)/README.md).
 - String traversal and reversal.
 - Palindrome checking.
 
-**Status:** Seven Python files recorded. Code review and testing pending.
+**Status:** Seven Python files recorded. Code review completed; execution and edge-case testing pending.
 
 See [Day 29 Documentation](Day-29~(28-12)/README.md).
-
 
 ## 📚 Day 31 – Python Loop-Based Programming Problems
 
@@ -243,10 +242,37 @@ See [Day 29 Documentation](Day-29~(28-12)/README.md).
 - Counter and accumulator variables.
 - Nested loops and factorial calculations.
 
-**Status:** Six individual Python files and the original 50-problem worksheet recorded. Code review identified corrections pending.
+**Status:** Six Python files recorded. Code review completed and corrections verified on GitHub. Runtime testing pending.
 
 See [Day 31 Documentation](Day-31~(30-12)/README.md).
 
+## 📚 Day 33 – Python 50 Loops Homework
+
+**Date:** 01 January 2027
+
+### Problems Recorded
+
+1. Find GCD of Two Numbers
+2. Find LCM of Two Numbers
+3. Check Perfect Number
+4. Find Prime Numbers Between Two Numbers
+5. Count Uppercase and Lowercase Characters
+6. Count Vowels, Consonants, Digits and Special Characters
+
+### Concepts Practised
+
+- GCD and LCM calculations.
+- Divisibility and number properties.
+- Perfect number and prime number checking.
+- For loops and while loops.
+- Nested loops.
+- String traversal.
+- Character classification and counting.
+- Conditional statements and counters.
+
+**Status:** Six Python files recorded. Code review completed; corrections provided for Problems 08, 09 and 12. Updated code verification and execution testing pending.
+
+See [Day 33 Documentation](Day-33~(01-01-27)/README.md).
 
 ## 📈 Learning Approach
 
@@ -278,17 +304,21 @@ Practice progress is maintained through individual session documentation and a c
 
 ### Scheduled Practice Session Updates
 
-| Session | Date | Status |
-|---|---|---|
-| PS-01 | 23-11-2026 | Recorded |
-| PS-02 | 25-11-2026 | Recorded |
-| PS-03 | 27-11-2026 | Recorded |
-| PS-04 | 30-11-2026 | Recorded |
-| PS-05 | 02-12-2026 | Recorded |
-| PS-06 | 04-12-2026 | Recorded |
-| PS-07 | 07-12-2026 | Cancelled |
-| PS-08 | 09-12-2026 | Recorded |
-| PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
+| Session | Date | Day | Activity | Status |
+|---|---|---|---|---|
+| PS-01 | 23-11-2026 | Monday | GitHub & LinkedIn Introduction | Recorded |
+| PS-02 | 25-11-2026 | Wednesday | GitHub Workflow & Daily Python Submission | Recorded |
+| PS-03 | 27-11-2026 | Friday | LinkedIn Profile Optimization | Recorded |
+| PS-04 | 30-11-2026 | Monday | LinkedIn Professional Profile Development | Recorded |
+| PS-05 | 02-12-2026 | Wednesday | Python Assignment Practice – Q1 to Q4 | Recorded |
+| PS-06 | 04-12-2026 | Friday | Mathematical Operations, Number Comparison & Employee Salary Calculator | Recorded |
+| PS-07 | 07-12-2026 | Monday | Practice Session Cancelled | Cancelled |
+| PS-08 | 09-12-2026 | Wednesday | Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Recorded |
+| PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications | Recorded; review pending |
+| PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Code recorded; testing pending |
+| PS-11 | 28-12-2026 | Monday | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Code review completed; testing pending |
+| PS-12 | 30-12-2026 | Wednesday | Python 50 Loops Homework – Problems 01–06 | Code review completed; testing pending |
+| PS-13 | 01-01-2027 | Friday | Python 50 Loops Homework – Problems 07–12 | Corrections provided; testing pending |
 
 **Important:** Day-16, Day-18, Day-20 and Day-22 are calendar-based repository folder labels. They do not automatically represent additional PS session numbers. Practice Session numbers follow the independent practice schedule and remain separate from regular PFS classroom Day numbers.
 

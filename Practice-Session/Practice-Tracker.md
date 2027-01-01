@@ -25,11 +25,9 @@
 | PS-08 | 09-12-2026 | Wednesday | Assignment Operators, Scholarship Eligibility, Membership Operators & String Operations | Python Coding & Assignment Practice | Recorded |
 | PS-09 | 21-12-2026 | Monday | Conditional Statements – Real-World Applications (ATM, Shopping, Hospital Billing & Loan EMI) | Python Coding & Assignment Practice | Recorded; review pending |
 | PS-10 | 23-12-2026 | Wednesday | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Python Coding & Problem Solving | Code recorded; testing pending |
-| PS-11 | 28-12-2026 | Monday | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Python Coding & Problem Solving | Seven files recorded; review pending |
-| PS-12 | 30-12-2026 | Wednesday | Python Loop-Based Programming – Problems 01–06 | Python Coding & Problem Solving | Six files recorded; corrections and testing pending |
-
-
-
+| PS-11 | 28-12-2026 | Monday | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Python Coding & Problem Solving | Seven files recorded; review completed; testing pending |
+| PS-12 | 30-12-2026 | Wednesday | Python Loop-Based Programming – Problems 01–06 | Python Coding & Problem Solving | Six files recorded; code review completed; testing pending |
+| PS-13 | 01-01-2027 | Friday | Python 50 Loops Homework – Problems 07–12 | Python Coding & Problem Solving | Six files recorded; corrections provided; testing pending |
 
 **Practice Schedule:** Monday, Wednesday and Friday only.
 
@@ -47,13 +45,11 @@ These records are maintained separately until their exact independent practice s
 | Day-18 | 14-12-2026 | Character and Word Counter – Task 5 | Code recorded; remaining calculations pending |
 | Day-20 | 16-12-2026 | Student Marks List – Python Lists, indexing and built-in functions | Partially completed; remaining calculations pending |
 | Day-22 | 18-12-2026 | Python Conditional Statements – six programs and supporting PDF | Programs recorded; review pending |
-| Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs 7–8 recorded; Program 9 improved; Program 10 solution added; testing pending |
+| Day-24 | 21-12-2026 | Conditional Statements – Programs 7–10: ATM Withdrawal, Shopping Discount, Patient Billing and Loan EMI | Programs recorded; testing pending |
 | Day-26 | 23-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 01–06 | Six Python files recorded; execution and testing pending |
-| Day-29 | 28-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Seven Python files recorded; code review and testing pending |
-| Day-31 | 30-12-2026 | Python 50 Loops Homework – Problems 01–06 | Six Python files recorded; code review and testing pending |
-
-
-
+| Day-29 | 28-12-2026 | Python Loop-Based Coding & Interview Problems – Problems 07–13 | Seven Python files recorded; code review completed; testing pending |
+| Day-31 | 30-12-2026 | Python 50 Loops Homework – Problems 01–06 | Six Python files recorded; corrections verified on GitHub; testing pending |
+| Day-33 | 01-01-2027 | Python 50 Loops Homework – Problems 07–12 | Six Python files recorded; corrections provided for Problems 08, 09 and 12; testing pending |
 
 ---
 
@@ -124,7 +120,7 @@ These records are maintained separately until their exact independent practice s
 | Membership operators (`in`, `not in`) | — | Practised – PS-08 |
 | String indexing and slicing | — | Practised – PS-08 |
 | String methods (`strip`, `upper`, `lower`, `title`, `split`) | — | Practised – PS-08 |
-| Character counting, word counting and space counting | 14-12-2026 | Code recorded; vowels, consonants and digits pending |
+| Character counting, word counting and space counting | 14-12-2026 | Code recorded; remaining calculations pending |
 | Positive, negative and zero | 18-12-2026 | Code recorded – Day-22 |
 | Even or odd | 18-12-2026 | Code recorded – Day-22 |
 | Voting eligibility | 18-12-2026 | Code recorded – Day-22 |
@@ -138,8 +134,8 @@ These records are maintained separately until their exact independent practice s
 | Highest and lowest marks calculation | 16-12-2026 | Pending |
 | ATM withdrawal validation | 21-12-2026 | Code recorded; testing pending – Day-24 |
 | Shopping discount and delivery calculation | 21-12-2026 | Code recorded; testing pending – Day-24 |
-| Hospital patient billing and input validation | 21-12-2026 | Improved; testing pending – Day-24 |
-| Loan eligibility and EMI estimation | 21-12-2026 | Solution added; testing pending – Day-24 |
+| Hospital patient billing and input validation | 21-12-2026 | Code recorded; testing pending – Day-24 |
+| Loan eligibility and EMI estimation | 21-12-2026 | Solution recorded; testing pending – Day-24 |
 | Loop-based sum of list elements | 23-12-2026 | Code recorded; testing pending – Day-26 |
 | Finding largest and smallest elements using loops | 23-12-2026 | Code recorded; testing pending – Day-26 |
 | Counting even and odd elements | 23-12-2026 | Code recorded; testing pending – Day-26 |
@@ -149,19 +145,22 @@ These records are maintained separately until their exact independent practice s
 | Removing duplicate list elements | 28-12-2026 | Code recorded; testing pending – Day-29 |
 | Finding duplicate elements in a list | 28-12-2026 | Code recorded; testing pending – Day-29 |
 | Left rotation of a list | 28-12-2026 | Code recorded; testing pending – Day-29 |
-| Counting vowels and consonants | 28-12-2026 | Code recorded; character classification review pending – Day-29 |
-| Reversing a string using a loop | 28-12-2026 | Code recorded; output formatting review pending – Day-29 |
+| Counting vowels and consonants | 28-12-2026 | Code recorded; testing pending – Day-29 |
+| Reversing a string using a loop | 28-12-2026 | Code recorded; testing pending – Day-29 |
 | Checking a palindrome | 28-12-2026 | Code recorded; testing pending – Day-29 |
-| Printing numbers in reverse using a for loop | 30-12-2026 | Code recorded; testing pending – Day-31 |
-| Sum of even and odd numbers using loops | 30-12-2026 | Code recorded; range correction pending – Day-31 |
-| Conditional multiplication table | 30-12-2026 | Code recorded; testing pending – Day-31 |
-| Counting digits greater than 5 | 30-12-2026 | Code recorded; negative input handling pending – Day-31 |
-| Product of digits using a while loop | 30-12-2026 | Code recorded; testing pending – Day-31 |
-| Strong Number and factorial of digits | 30-12-2026 | Implementation correction required – Day-31 |
-| Digit extraction using `% 10` and `// 10` | 30-12-2026 | Practised in Programs 04 and 05 – Day-31 |
-
-
-
+| Printing numbers in reverse using a for loop | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Sum of even and odd numbers using loops | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Conditional multiplication table | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Counting digits greater than 5 | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Product of digits using a while loop | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Strong Number and factorial of digits | 30-12-2026 | Code reviewed; testing pending – Day-31 |
+| Digit extraction using `% 10` and `// 10` | 30-12-2026 | Practised – Day-31 |
+| Finding GCD using the Euclidean Algorithm | 01-01-2027 | Code reviewed; independent revision pending – Day-33 |
+| Finding LCM using loops and divisibility | 01-01-2027 | Correction provided; testing pending – Day-33 |
+| Perfect Number checking using divisors | 01-01-2027 | Correction provided; testing pending – Day-33 |
+| Finding prime numbers using nested loops | 01-01-2027 | Code reviewed; testing pending – Day-33 |
+| Counting uppercase and lowercase characters | 01-01-2027 | Code reviewed; testing pending – Day-33 |
+| Counting vowels, consonants, digits and special characters | 01-01-2027 | Correction provided; testing pending – Day-33 |
 
 ---
 
@@ -186,16 +185,18 @@ These records are maintained separately until their exact independent practice s
 17. Complete Problems 07–10 from the Day-26 collection.
 18. Execute and test Problems 01–06 with normal and edge-case inputs.
 19. Practise solving loop-based list problems independently.
-20. Review and correct Problems 07–13 from Day-29.
+20. Review and test Problems 07–13 from Day-29.
 21. Test list-based problems with empty lists, duplicate values and repeated elements.
 22. Test string programs with uppercase letters, spaces, digits and special characters.
-23. Continue the remaining Problems 14–20 in the 50-problem collection.
-24. Correct and test Day-31 Problems 01–06.
-25. Fix the range in Problem 02 so the calculation includes N.
-26. Review digit extraction and negative number handling in Problems 04 and 05.
-27. Implement Strong Number checking in Problem 06 using nested loops and factorial calculations.
-28. Continue Problems 07–10 from the 50 Loops Homework collection.
-29. Execute every program using the supplied test cases and relevant boundary cases.
+23. Continue Problems 14–20 in the 50-problem collection.
+24. Execute and test Day-31 Problems 01–06.
+25. Revise digit extraction, range handling and factorial calculations.
+26. Correct and test Day-33 Problems 08, 09 and 12.
+27. Execute all six Day-33 programs using the supplied test cases.
+28. Practise GCD and LCM calculations independently.
+29. Revise Perfect Number and Prime Number checking using loops.
+30. Practise uppercase, lowercase, vowel, consonant, digit and special character counting.
+31. Continue Problems 13–20 from the 50 Loops Homework collection.
 
 ---
 
